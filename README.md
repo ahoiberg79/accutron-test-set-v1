@@ -1,5 +1,14 @@
 # Accutron Test Set
 
+## Firmware downloads
+
+**Current recommended MKI firmware: v1.9** — updated measurement logic. [Download sketch](firmware/MKI_v1_9/MKI_v1_9.ino).
+
+Previous versions remain available: [v1.7](accutron_PCB_test_code_v1.7.ino) and [v1.5](accutron_test_code_v1.5.ino). Use only MKI firmware on MKI hardware. The original source header of v1.9 is retained unchanged, including its historical experimental label.
+
+For Arduino IDE, select Arduino Nano (ATmega328P; try Old Bootloader if needed) and install Adafruit GFX, SSD1306, ADS1X15 and BusIO. Disconnect all movements and test leads before uploading. Save the sketch in a folder matching its filename without `.ino`.
+
+
 Modern digital bench supply and current meter for Bulova Accutron tuning fork movements.
 
 Designed for:
